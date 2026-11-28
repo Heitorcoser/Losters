@@ -413,6 +413,20 @@ const Sfx = (() => {
              Am: A6 . G6 . E6 . C6 . | Dm: F6 . E6 . D6 . A5 . | E: B5 . G#5 . E5 . G#5 B5 | E: E6 . . . B5 . E6 . |
              F: A5 . C6 . F6 . C6 . | G: B5 . D6 . G6 . D6 . | Am: C6 . E6 . A6 . G6 E6 | Am: A6 . . . E6 . . . |
              Dm: D6 . F6 . A6 . F6 . | E: E6 . G#6 . B6 . G#6 . | F: F6 . E6 . D6 . C6 . | E: B5 . . . G#5 . E5 .` },
+    // ---------- CAPÍTULO 2, FASE 4 ----------
+    farol: { bpm: 72, lead: 'bell', lead2: 'flute', pad: 'strings', arp: 'harp', bass: 'bassTri', bassPat: 'root', drums: null, leadVol: 0.8,
+      bars: `Am: E5 . . . A5 . B5 . | F: C6 . . . A5 . . . | C: G5 . . . E5 . G5 . | G: D5 . . . B4 . . . |
+             Am: A5 . . . C6 . E6 . | F: D6 . C6 . A5 . . . | Dm: F5 . A5 . D6 . C6 . | E: B5 . . . G#5 . . .` },
+    sombra4: { bpm: 150, lead: 'square', lead2: 'bell', pad: 'organ', arp: 'harp', bass: 'bassSaw', bassPat: 'eighths', drums: 'boss',
+      bars: `Em: E5 . G5 . B5 . E6 D6 | C: C6 . B5 . G5 . E5 G5 | D: F#5 . A5 . D6 . C6 A5 | B: D#6 . . . B5 . F#5 . |
+             Em: G5 . B5 . E6 . G6 F#6 | Am: E6 . C6 . A5 . C6 E6 | B7: D#6 . F#6 . B6 . A6 F#6 | Em: E6 . . . B5 . E5 . |
+             C: E6 . . . G6 . E6 . | G: D6 . . . B5 . G5 . | Am: C6 . E6 . A6 . G6 E6 | B: D#6 . . . F#6 . . . |
+             C: G6 . F#6 . E6 . C6 . | D: A6 . G6 . F#6 . D6 . | Em: G6 . F#6 . E6 . B5 . | B7: D#6 . . . B5 . . .` },
+    aurora4: { bpm: 76, lead: 'bell', lead2: 'flute', pad: 'strings', arp: 'harp', bass: 'bassTri', bassPat: 'root', drums: 'soft', leadVol: 0.85,
+      bars: `D: F#5 . A5 . D6 . . . | A: E6 . C#6 . A5 . . . | Bm: D6 . F#6 . B5 . . . | G: G5 . B5 . D6 . E6 . |
+             D: F#6 . . . E6 . D6 . | G: B5 . D6 . G6 . F#6 . | Em: E6 . G6 . B5 . D6 . | A: C#6 . . . E6 . . . |
+             G: D6 . . . B5 . G5 . | D: A5 . . . F#5 . D5 . | Em: G5 . B5 . E6 . D6 . | A: C#6 . E6 . A6 . G6 . |
+             G: B6 . A6 . G6 . D6 . | D: F#6 . . . A6 . . . | A: E6 . C#6 . A5 . E6 . | D: D6 . . . - - - -` },
     victory: { bpm: 120, lead: 'brass', lead2: 'bell', pad: 'organ', arp: 'harp', bass: 'bassPluck', bassPat: 'rootfifth', drums: 'pop',
       bars: `C: C5 . E5 . G5 . C6 . | F: A5 . . . F5 . A5 . | G: B5 . D6 . G5 . B5 . | C: C6 . . . . . - -` },
   };

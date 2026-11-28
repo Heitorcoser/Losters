@@ -98,7 +98,7 @@ encontre um dragão, enfrente o Mestre Encapuzado... e descubra para onde você 
 
 | | |
 |---|---|
-| Fases | **17** (14 no Capítulo 1 + 3 do Capítulo 2, e vem mais) |
+| Fases | **18** (14 no Capítulo 1 + 4 do Capítulo 2, e vem mais) |
 | Chefes | **10+** |
 | Personagens | **40+** |
 | Músicas | **45+** |
@@ -432,7 +432,20 @@ Algumas lutas da história são **1 contra 1** (como contra o Mestre Encapuzado)
 
 </details>
 
-> **Capítulo 2, Fase 4: em breve.**
+<details>
+<summary><b>🌌 Fase 4 — A Luz da Aurora</b></summary>
+
+<br>
+
+- De volta à Vila Aurora... e a **aurora do céu se apagou**. A sombra que morava dentro da Carmim fugiu pro **Farol** no alto da montanha e levou a luz junto.
+- As **seis almas** do Altar voltam pra ajudar. Leve cada uma até uma **lamparina** da trilha escura: cada luz acesa espanta a névoa de sombra.
+- **Fragmentos de Sombra** no caminho. Dá pra lutar ou fazer as pazes.
+- No topo, a batalha contra **A Sombra**, no **escuro**: você só enxerga perto da sua alma, e quanto mais calma ela fica, menos escuro fica. Novo em AGIR: `Almas: Luz`.
+- O farol acende, a aurora volta... e a Sombra vira a **Sombrinha**.
+
+</details>
+
+> **Capítulo 2, Fase 5: em breve.**
 
 ---
 
@@ -562,7 +575,7 @@ www/              o jogo (HTML5 Canvas + WebAudio)
   js/sprites*.js    pixel art e tiles de cada fase
   js/phase1-14.js   as 14 fases do Capítulo 1
   js/cap2.js        lista de capítulos e estrutura do Capítulo 2
-  js/c2fase1-3.js   as 3 fases do Capítulo 2
+  js/c2fase1-4.js   as 4 fases do Capítulo 2
   js/quests.js      painel de missões e seta de objetivo
   js/main.js        título, cartões de fase, finais e créditos
   lib/peerjs.min.js PeerJS (licença MIT)

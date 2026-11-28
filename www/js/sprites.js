@@ -388,6 +388,7 @@ function buildSprites() {
   buildSprites8();
   buildSprites9();
   buildSprites10();
+  buildSprites11();
 }
 
 // ---------- TILES (16x16) gerados proceduralmente ----------
